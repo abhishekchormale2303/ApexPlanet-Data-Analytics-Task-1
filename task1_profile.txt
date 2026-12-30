@@ -1,0 +1,32 @@
+APEXPLANET TASK 1 — INITIAL DATA PROFILE
+
+Worksheet: Sales_Dataset
+Rows: 1000
+Columns: 12
+Date range: 2025-01-01 to 2026-01-01
+Missing values:
+Order_ID          0
+Order_Date        0
+Customer_ID       0
+Customer_Name     0
+Age              20
+Gender            0
+City             13
+Product           0
+Category          0
+Quantity          0
+Unit_Price        0
+Total_Sales       0
+Exact duplicate rows: 0
+Age median used for imputation: 41
+Total sales (original): 139,399,439.65
+Sales formula mismatches: 0
+IQR outlier bounds for Total_Sales: -187,917.74 to 438,707.26
+Rows flagged as Total_Sales outliers: 19
+
+Cleaning choices:
+- Missing Age -> median imputation.
+- Missing City -> "Unknown".
+- Date -> YYYY-MM-DD.
+- Total_Sales recalculated as Quantity * Unit_Price.
+- Outliers are flagged, not removed.

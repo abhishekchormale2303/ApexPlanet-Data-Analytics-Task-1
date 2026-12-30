@@ -1,0 +1,14 @@
+Column,Data_Type,Description,Business_Relevance
+Order_ID,Text,Order identifier,Order-level tracking; check uniqueness
+Order_Date,Date (YYYY-MM-DD),Date on which the order was placed,Trend and seasonality analysis
+Customer_ID,Text,Customer identifier,Customer-level grouping and repeat purchase analysis
+Customer_Name,Text,Customer display name,Customer-level reporting
+Age,Numeric (years),Age of the customer,Customer demographic segmentation
+Gender,Categorical,Customer gender as recorded,Demographic comparison
+City,Categorical,Customer city,Geographic sales analysis
+Product,Categorical,Product purchased,Product performance analysis
+Category,Categorical,Product category,Category-level sales analysis
+Quantity,Integer,Number of units purchased,Volume analysis
+Unit_Price,Decimal,Price per unit,Pricing and revenue calculations
+Total_Sales,Decimal,Quantity multiplied by unit price,Revenue / sales value
+Sales_Outlier_Flag,Boolean,True when Total_Sales falls outside 1.5×IQR bounds,Review unusually high/low sales; not automatically an error
